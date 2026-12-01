@@ -552,7 +552,7 @@
       "url": "https://github.com/MAIF/maif.github.io",
       "description": "MAIF OSS webiste",
       "homepage": "https://maif.github.io",
-      "pushed_at": "2026-11-29T00:35:29Z",
+      "pushed_at": "2026-11-30T00:35:59Z",
       "contributors": [
         null,
         "baudelotphilippe",
@@ -572,10 +572,10 @@
         "cwoodrow",
         null
       ],
-      "commits_count": 12964,
+      "commits_count": 12965,
       "commits_per_contributor": [
         {
-          "commits_count": 12646
+          "commits_count": 12647
         },
         {
           "name": "baudelotphilippe",
@@ -795,7 +795,7 @@
       "url": "https://github.com/MAIF/izanami",
       "description": "Izanami is a centralized versatile feature flag solution, well suited for micro service architectures.",
       "homepage": "https://maif.github.io/izanami/",
-      "pushed_at": "2026-11-27T16:29:10Z",
+      "pushed_at": "2026-11-30T10:05:38Z",
       "contributors": [
         "ptitFicus",
         null,
@@ -1107,7 +1107,7 @@
       "url": "https://github.com/MAIF/daikoku",
       "description": "The developer portal that was missing in Otoroshi ",
       "homepage": "https://maif.github.io/daikoku",
-      "pushed_at": "2026-11-27T11:04:02Z",
+      "pushed_at": "2026-11-30T10:11:07Z",
       "contributors": [
         "quentinovega",
         null,
@@ -1348,7 +1348,7 @@
       ]
     },
     "undefined": {
-      "commits_count": 15541,
+      "commits_count": 15542,
       "projects": [
         "otoroshi",
         "otoroshi",
