@@ -5,7 +5,7 @@
       "url": "https://github.com/MAIF/otoroshi",
       "description": "Lightweight api management on top of a modern http reverse proxy",
       "homepage": "https://www.otoroshi.io",
-      "pushed_at": "2026-11-27T15:56:20Z",
+      "pushed_at": "2026-12-01T19:13:22Z",
       "contributors": [
         "mathieuancelin",
         "Zwiterrion",
@@ -36,13 +36,13 @@
         "lucbu",
         null
       ],
-      "commits_count": 12422,
+      "commits_count": 12424,
       "commits_per_contributor": [
         {
           "name": "mathieuancelin",
           "avatar_url": "https://avatars.githubusercontent.com/u/277206?v=4",
           "url": "https://github.com/mathieuancelin",
-          "commits_count": 8528
+          "commits_count": 8529
         },
         {
           "name": "Zwiterrion",
@@ -51,7 +51,7 @@
           "commits_count": 1847
         },
         {
-          "commits_count": 777
+          "commits_count": 778
         },
         {
           "commits_count": 524
@@ -552,7 +552,7 @@
       "url": "https://github.com/MAIF/maif.github.io",
       "description": "MAIF OSS webiste",
       "homepage": "https://maif.github.io",
-      "pushed_at": "2026-11-30T00:35:59Z",
+      "pushed_at": "2026-12-01T00:46:46Z",
       "contributors": [
         null,
         "baudelotphilippe",
@@ -572,10 +572,10 @@
         "cwoodrow",
         null
       ],
-      "commits_count": 12965,
+      "commits_count": 12966,
       "commits_per_contributor": [
         {
-          "commits_count": 12647
+          "commits_count": 12648
         },
         {
           "name": "baudelotphilippe",
@@ -769,18 +769,18 @@
       "url": "https://github.com/MAIF/izanami-java-client",
       "description": "Java Client for Izanami V2",
       "homepage": null,
-      "pushed_at": "2026-11-19T16:19:34Z",
+      "pushed_at": "2026-12-01T16:07:20Z",
       "contributors": [
         "ptitFicus",
         "webskin"
       ],
-      "commits_count": 85,
+      "commits_count": 89,
       "commits_per_contributor": [
         {
           "name": "ptitFicus",
           "avatar_url": "https://avatars.githubusercontent.com/u/1528358?v=4",
           "url": "https://github.com/ptitFicus",
-          "commits_count": 84
+          "commits_count": 88
         },
         {
           "name": "webskin",
@@ -795,7 +795,7 @@
       "url": "https://github.com/MAIF/izanami",
       "description": "Izanami is a centralized versatile feature flag solution, well suited for micro service architectures.",
       "homepage": "https://maif.github.io/izanami/",
-      "pushed_at": "2026-11-30T10:05:38Z",
+      "pushed_at": "2026-12-01T14:59:05Z",
       "contributors": [
         "ptitFicus",
         null,
@@ -809,16 +809,16 @@
         "Zwiterrion",
         "super7ramp"
       ],
-      "commits_count": 877,
+      "commits_count": 882,
       "commits_per_contributor": [
         {
           "name": "ptitFicus",
           "avatar_url": "https://avatars.githubusercontent.com/u/1528358?v=4",
           "url": "https://github.com/ptitFicus",
-          "commits_count": 497
+          "commits_count": 500
         },
         {
-          "commits_count": 230
+          "commits_count": 232
         },
         {
           "name": "baudelotphilippe",
@@ -1107,7 +1107,7 @@
       "url": "https://github.com/MAIF/daikoku",
       "description": "The developer portal that was missing in Otoroshi ",
       "homepage": "https://maif.github.io/daikoku",
-      "pushed_at": "2026-11-30T10:11:07Z",
+      "pushed_at": "2026-12-01T07:45:53Z",
       "contributors": [
         "quentinovega",
         null,
@@ -1324,7 +1324,7 @@
       "name": "mathieuancelin",
       "avatar_url": "https://avatars.githubusercontent.com/u/277206?v=4",
       "url": "https://github.com/mathieuancelin",
-      "commits_count": 8803,
+      "commits_count": 8804,
       "projects": [
         "otoroshi",
         "nio",
@@ -1348,7 +1348,7 @@
       ]
     },
     "undefined": {
-      "commits_count": 15542,
+      "commits_count": 15546,
       "projects": [
         "otoroshi",
         "otoroshi",
@@ -1428,7 +1428,7 @@
       "name": "ptitFicus",
       "avatar_url": "https://avatars.githubusercontent.com/u/1528358?v=4",
       "url": "https://github.com/ptitFicus",
-      "commits_count": 796,
+      "commits_count": 803,
       "projects": [
         "otoroshi",
         "maif.github.io",

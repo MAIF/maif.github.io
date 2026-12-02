@@ -1,5 +1,13 @@
 [
   {
+    "highlights": "<p>🆔 add projectId to backend response</p>\n<p>🔑 open personal access token for all users</p>\n<p>🏎️ SQL optimization</p>\n<p>﹪ fix percentage repartitions in valued flags</p>\n<p>🪣 predefined string values</p>",
+    "project": "izanami",
+    "date": "2026-12-01T14:59:15Z",
+    "name": "v2.30.0",
+    "zip": "https://api.github.com/repos/MAIF/izanami/zipball/v2.30.0",
+    "url": "https://github.com/MAIF/izanami/releases/tag/v2.30.0"
+  },
+  {
     "highlights": "<p>🏷️ Allow the use of <code>groups</code>, allowing to enable a flag for all users belonging to a group among a given list</p>",
     "project": "izanami",
     "date": "2026-11-02T14:37:24Z",
