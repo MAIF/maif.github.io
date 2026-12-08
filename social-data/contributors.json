@@ -5,7 +5,7 @@
       "url": "https://github.com/MAIF/otoroshi",
       "description": "Lightweight api management on top of a modern http reverse proxy",
       "homepage": "https://www.otoroshi.io",
-      "pushed_at": "2026-12-05T21:59:10Z",
+      "pushed_at": "2026-12-07T21:08:27Z",
       "contributors": [
         "mathieuancelin",
         "Zwiterrion",
@@ -36,13 +36,13 @@
         "lucbu",
         null
       ],
-      "commits_count": 12450,
+      "commits_count": 12469,
       "commits_per_contributor": [
         {
           "name": "mathieuancelin",
           "avatar_url": "https://avatars.githubusercontent.com/u/277206?v=4",
           "url": "https://github.com/mathieuancelin",
-          "commits_count": 8548
+          "commits_count": 8561
         },
         {
           "name": "Zwiterrion",
@@ -54,7 +54,7 @@
           "commits_count": 779
         },
         {
-          "commits_count": 530
+          "commits_count": 536
         },
         {
           "name": "baudelotphilippe",
@@ -303,7 +303,7 @@
         "mattchdt",
         "JacquesOpaux",
         "develop-cs",
-        null,
+        "timothee-queffelec-maif",
         null,
         null,
         "Jupihawx",
@@ -343,6 +343,9 @@
           "commits_count": 10
         },
         {
+          "name": "timothee-queffelec-maif",
+          "avatar_url": "https://avatars.githubusercontent.com/u/365925915?v=4",
+          "url": "https://github.com/timothee-queffelec-maif",
           "commits_count": 5
         },
         {
@@ -552,7 +555,7 @@
       "url": "https://github.com/MAIF/maif.github.io",
       "description": "MAIF OSS webiste",
       "homepage": "https://maif.github.io",
-      "pushed_at": "2026-12-06T00:34:22Z",
+      "pushed_at": "2026-12-07T00:34:07Z",
       "contributors": [
         null,
         "baudelotphilippe",
@@ -572,10 +575,10 @@
         "cwoodrow",
         null
       ],
-      "commits_count": 12971,
+      "commits_count": 12972,
       "commits_per_contributor": [
         {
-          "commits_count": 12653
+          "commits_count": 12654
         },
         {
           "name": "baudelotphilippe",
@@ -769,7 +772,7 @@
       "url": "https://github.com/MAIF/izanami-java-client",
       "description": "Java Client for Izanami V2",
       "homepage": null,
-      "pushed_at": "2026-12-01T16:07:20Z",
+      "pushed_at": "2026-12-08T00:01:45Z",
       "contributors": [
         "ptitFicus",
         "webskin"
@@ -795,7 +798,7 @@
       "url": "https://github.com/MAIF/izanami",
       "description": "Izanami is a centralized versatile feature flag solution, well suited for micro service architectures.",
       "homepage": "https://maif.github.io/izanami/",
-      "pushed_at": "2026-12-07T00:21:43Z",
+      "pushed_at": "2026-12-07T01:23:23Z",
       "contributors": [
         "ptitFicus",
         null,
@@ -1107,7 +1110,7 @@
       "url": "https://github.com/MAIF/daikoku",
       "description": "The developer portal that was missing in Otoroshi ",
       "homepage": "https://maif.github.io/daikoku",
-      "pushed_at": "2026-12-04T16:04:22Z",
+      "pushed_at": "2026-12-07T09:46:56Z",
       "contributors": [
         "quentinovega",
         null,
@@ -1124,7 +1127,7 @@
         null,
         null
       ],
-      "commits_count": 4363,
+      "commits_count": 4366,
       "commits_per_contributor": [
         {
           "name": "quentinovega",
@@ -1133,13 +1136,13 @@
           "commits_count": 2220
         },
         {
-          "commits_count": 754
+          "commits_count": 755
         },
         {
           "name": "Zwiterrion",
           "avatar_url": "https://avatars.githubusercontent.com/u/6641669?v=4",
           "url": "https://github.com/Zwiterrion",
-          "commits_count": 729
+          "commits_count": 731
         },
         {
           "name": "baudelotphilippe",
@@ -1324,7 +1327,7 @@
       "name": "mathieuancelin",
       "avatar_url": "https://avatars.githubusercontent.com/u/277206?v=4",
       "url": "https://github.com/mathieuancelin",
-      "commits_count": 8823,
+      "commits_count": 8836,
       "projects": [
         "otoroshi",
         "nio",
@@ -1337,7 +1340,7 @@
       "name": "Zwiterrion",
       "avatar_url": "https://avatars.githubusercontent.com/u/6641669?v=4",
       "url": "https://github.com/Zwiterrion",
-      "commits_count": 2671,
+      "commits_count": 2673,
       "projects": [
         "otoroshi",
         "maif.github.io",
@@ -1348,7 +1351,7 @@
       ]
     },
     "undefined": {
-      "commits_count": 15560,
+      "commits_count": 15563,
       "projects": [
         "otoroshi",
         "otoroshi",
@@ -1363,7 +1366,6 @@
         "nio",
         "nio",
         "nio",
-        "meteole",
         "meteole",
         "meteole",
         "meteole",
@@ -1691,6 +1693,15 @@
         "meteole",
         "maif.github.io",
         "arta"
+      ]
+    },
+    "timothee-queffelec-maif": {
+      "name": "timothee-queffelec-maif",
+      "avatar_url": "https://avatars.githubusercontent.com/u/365925915?v=4",
+      "url": "https://github.com/timothee-queffelec-maif",
+      "commits_count": 5,
+      "projects": [
+        "meteole"
       ]
     },
     "Jupihawx": {
@@ -2137,6 +2148,7 @@
     "Mcdostone",
     "FDJFDJ",
     "NP4567-dev",
+    "timothee-queffelec-maif",
     "omahs",
     "SelligtomGit86",
     "baptiste-gaillet",
