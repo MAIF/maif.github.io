@@ -5,7 +5,7 @@
       "url": "https://github.com/MAIF/otoroshi",
       "description": "Lightweight api management on top of a modern http reverse proxy",
       "homepage": "https://www.otoroshi.io",
-      "pushed_at": "2026-12-09T14:36:47Z",
+      "pushed_at": "2026-12-10T21:29:39Z",
       "contributors": [
         "mathieuancelin",
         "Zwiterrion",
@@ -36,13 +36,13 @@
         "lucbu",
         null
       ],
-      "commits_count": 12471,
+      "commits_count": 12481,
       "commits_per_contributor": [
         {
           "name": "mathieuancelin",
           "avatar_url": "https://avatars.githubusercontent.com/u/277206?v=4",
           "url": "https://github.com/mathieuancelin",
-          "commits_count": 8561
+          "commits_count": 8570
         },
         {
           "name": "Zwiterrion",
@@ -51,7 +51,7 @@
           "commits_count": 1849
         },
         {
-          "commits_count": 779
+          "commits_count": 780
         },
         {
           "commits_count": 536
@@ -555,7 +555,7 @@
       "url": "https://github.com/MAIF/maif.github.io",
       "description": "MAIF OSS webiste",
       "homepage": "https://maif.github.io",
-      "pushed_at": "2026-12-09T00:31:08Z",
+      "pushed_at": "2026-12-10T00:35:52Z",
       "contributors": [
         null,
         "baudelotphilippe",
@@ -575,10 +575,10 @@
         "cwoodrow",
         null
       ],
-      "commits_count": 12974,
+      "commits_count": 12975,
       "commits_per_contributor": [
         {
-          "commits_count": 12656
+          "commits_count": 12657
         },
         {
           "name": "baudelotphilippe",
@@ -1034,7 +1034,7 @@
       "url": "https://github.com/MAIF/eurybia",
       "description": "⚓ Eurybia monitors model drift over time and securizes model deployment with data validation ",
       "homepage": "https://maif.github.io/eurybia/",
-      "pushed_at": "2026-11-13T14:55:37Z",
+      "pushed_at": "2026-12-10T14:32:05Z",
       "contributors": [
         "ThomasBouche",
         "guillaume-vignal",
@@ -1047,7 +1047,7 @@
         "SebastienBidault",
         "ZakariaRida96"
       ],
-      "commits_count": 154,
+      "commits_count": 155,
       "commits_per_contributor": [
         {
           "name": "ThomasBouche",
@@ -1059,7 +1059,7 @@
           "name": "guillaume-vignal",
           "avatar_url": "https://avatars.githubusercontent.com/u/41540039?v=4",
           "url": "https://github.com/guillaume-vignal",
-          "commits_count": 44
+          "commits_count": 45
         },
         {
           "commits_count": 13
@@ -1129,7 +1129,7 @@
       "url": "https://github.com/MAIF/daikoku",
       "description": "The developer portal that was missing in Otoroshi ",
       "homepage": "https://maif.github.io/daikoku",
-      "pushed_at": "2026-12-09T16:16:06Z",
+      "pushed_at": "2026-12-10T15:58:58Z",
       "contributors": [
         "quentinovega",
         null,
@@ -1146,22 +1146,22 @@
         null,
         null
       ],
-      "commits_count": 4374,
+      "commits_count": 4386,
       "commits_per_contributor": [
         {
           "name": "quentinovega",
           "avatar_url": "https://avatars.githubusercontent.com/u/9131476?v=4",
           "url": "https://github.com/quentinovega",
-          "commits_count": 2227
+          "commits_count": 2232
         },
         {
-          "commits_count": 756
+          "commits_count": 758
         },
         {
           "name": "Zwiterrion",
           "avatar_url": "https://avatars.githubusercontent.com/u/6641669?v=4",
           "url": "https://github.com/Zwiterrion",
-          "commits_count": 731
+          "commits_count": 736
         },
         {
           "name": "baudelotphilippe",
@@ -1346,7 +1346,7 @@
       "name": "mathieuancelin",
       "avatar_url": "https://avatars.githubusercontent.com/u/277206?v=4",
       "url": "https://github.com/mathieuancelin",
-      "commits_count": 8836,
+      "commits_count": 8845,
       "projects": [
         "otoroshi",
         "nio",
@@ -1359,7 +1359,7 @@
       "name": "Zwiterrion",
       "avatar_url": "https://avatars.githubusercontent.com/u/6641669?v=4",
       "url": "https://github.com/Zwiterrion",
-      "commits_count": 2678,
+      "commits_count": 2683,
       "projects": [
         "otoroshi",
         "maif.github.io",
@@ -1371,7 +1371,7 @@
       ]
     },
     "undefined": {
-      "commits_count": 15566,
+      "commits_count": 15570,
       "projects": [
         "otoroshi",
         "otoroshi",
@@ -1467,7 +1467,7 @@
       "name": "quentinovega",
       "avatar_url": "https://avatars.githubusercontent.com/u/9131476?v=4",
       "url": "https://github.com/quentinovega",
-      "commits_count": 2336,
+      "commits_count": 2341,
       "projects": [
         "otoroshi",
         "nio",
@@ -2005,7 +2005,7 @@
       "name": "guillaume-vignal",
       "avatar_url": "https://avatars.githubusercontent.com/u/41540039?v=4",
       "url": "https://github.com/guillaume-vignal",
-      "commits_count": 44,
+      "commits_count": 45,
       "projects": [
         "eurybia"
       ]
@@ -2138,8 +2138,8 @@
     "tstringerquantmetry",
     "benoitLebreton-perso",
     "ade-maif",
-    "develop-cs",
     "guillaume-vignal",
+    "develop-cs",
     "pierrebruninmaif",
     "mathieuancelinserli",
     "mattchdt",
