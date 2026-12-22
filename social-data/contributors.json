@@ -555,7 +555,7 @@
       "url": "https://github.com/MAIF/maif.github.io",
       "description": "MAIF OSS webiste",
       "homepage": "https://maif.github.io",
-      "pushed_at": "2026-12-20T00:28:48Z",
+      "pushed_at": "2026-12-21T00:34:33Z",
       "contributors": [
         null,
         "baudelotphilippe",
@@ -575,10 +575,10 @@
         "cwoodrow",
         null
       ],
-      "commits_count": 12985,
+      "commits_count": 12986,
       "commits_per_contributor": [
         {
-          "commits_count": 12667
+          "commits_count": 12668
         },
         {
           "name": "baudelotphilippe",
@@ -798,7 +798,7 @@
       "url": "https://github.com/MAIF/izanami",
       "description": "Izanami is a centralized versatile feature flag solution, well suited for micro service architectures.",
       "homepage": "https://maif.github.io/izanami/",
-      "pushed_at": "2026-12-18T01:23:10Z",
+      "pushed_at": "2026-12-21T01:23:44Z",
       "contributors": [
         "ptitFicus",
         null,
@@ -1371,7 +1371,7 @@
       ]
     },
     "undefined": {
-      "commits_count": 15608,
+      "commits_count": 15609,
       "projects": [
         "otoroshi",
         "otoroshi",
