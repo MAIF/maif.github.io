@@ -5,7 +5,7 @@
       "url": "https://github.com/MAIF/otoroshi",
       "description": "Lightweight api management on top of a modern http reverse proxy",
       "homepage": "https://www.otoroshi.io",
-      "pushed_at": "2026-12-20T17:29:55Z",
+      "pushed_at": "2026-12-23T20:32:24Z",
       "contributors": [
         "mathieuancelin",
         "Zwiterrion",
@@ -555,7 +555,7 @@
       "url": "https://github.com/MAIF/maif.github.io",
       "description": "MAIF OSS webiste",
       "homepage": "https://maif.github.io",
-      "pushed_at": "2026-12-22T00:28:17Z",
+      "pushed_at": "2026-12-23T00:27:48Z",
       "contributors": [
         null,
         "baudelotphilippe",
@@ -575,10 +575,10 @@
         "cwoodrow",
         null
       ],
-      "commits_count": 12987,
+      "commits_count": 12988,
       "commits_per_contributor": [
         {
-          "commits_count": 12669
+          "commits_count": 12670
         },
         {
           "name": "baudelotphilippe",
@@ -1129,7 +1129,7 @@
       "url": "https://github.com/MAIF/daikoku",
       "description": "The developer portal that was missing in Otoroshi ",
       "homepage": "https://maif.github.io/daikoku",
-      "pushed_at": "2026-12-18T17:02:22Z",
+      "pushed_at": "2026-12-23T14:19:50Z",
       "contributors": [
         "quentinovega",
         null,
@@ -1371,7 +1371,7 @@
       ]
     },
     "undefined": {
-      "commits_count": 15610,
+      "commits_count": 15611,
       "projects": [
         "otoroshi",
         "otoroshi",
