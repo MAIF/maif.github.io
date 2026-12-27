@@ -555,7 +555,7 @@
       "url": "https://github.com/MAIF/maif.github.io",
       "description": "MAIF OSS webiste",
       "homepage": "https://maif.github.io",
-      "pushed_at": "2026-12-25T00:28:21Z",
+      "pushed_at": "2026-12-26T00:28:15Z",
       "contributors": [
         null,
         "baudelotphilippe",
@@ -575,10 +575,10 @@
         "cwoodrow",
         null
       ],
-      "commits_count": 12990,
+      "commits_count": 12991,
       "commits_per_contributor": [
         {
-          "commits_count": 12672
+          "commits_count": 12673
         },
         {
           "name": "baudelotphilippe",
@@ -1371,7 +1371,7 @@
       ]
     },
     "undefined": {
-      "commits_count": 15613,
+      "commits_count": 15614,
       "projects": [
         "otoroshi",
         "otoroshi",
