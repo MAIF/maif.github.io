@@ -5,7 +5,7 @@
       "url": "https://github.com/MAIF/otoroshi",
       "description": "Lightweight api management on top of a modern http reverse proxy",
       "homepage": "https://www.otoroshi.io",
-      "pushed_at": "2026-12-23T20:32:24Z",
+      "pushed_at": "2026-12-28T11:16:58Z",
       "contributors": [
         "mathieuancelin",
         "Zwiterrion",
@@ -36,13 +36,13 @@
         "lucbu",
         null
       ],
-      "commits_count": 12584,
+      "commits_count": 12588,
       "commits_per_contributor": [
         {
           "name": "mathieuancelin",
           "avatar_url": "https://avatars.githubusercontent.com/u/277206?v=4",
           "url": "https://github.com/mathieuancelin",
-          "commits_count": 8655
+          "commits_count": 8658
         },
         {
           "name": "Zwiterrion",
@@ -51,7 +51,7 @@
           "commits_count": 1849
         },
         {
-          "commits_count": 791
+          "commits_count": 792
         },
         {
           "commits_count": 543
@@ -555,7 +555,7 @@
       "url": "https://github.com/MAIF/maif.github.io",
       "description": "MAIF OSS webiste",
       "homepage": "https://maif.github.io",
-      "pushed_at": "2026-12-27T00:31:05Z",
+      "pushed_at": "2026-12-28T00:31:31Z",
       "contributors": [
         null,
         "baudelotphilippe",
@@ -575,10 +575,10 @@
         "cwoodrow",
         null
       ],
-      "commits_count": 12992,
+      "commits_count": 12993,
       "commits_per_contributor": [
         {
-          "commits_count": 12674
+          "commits_count": 12675
         },
         {
           "name": "baudelotphilippe",
@@ -798,7 +798,7 @@
       "url": "https://github.com/MAIF/izanami",
       "description": "Izanami is a centralized versatile feature flag solution, well suited for micro service architectures.",
       "homepage": "https://maif.github.io/izanami/",
-      "pushed_at": "2026-12-25T14:28:58Z",
+      "pushed_at": "2026-12-28T01:23:58Z",
       "contributors": [
         "ptitFicus",
         null,
@@ -1346,7 +1346,7 @@
       "name": "mathieuancelin",
       "avatar_url": "https://avatars.githubusercontent.com/u/277206?v=4",
       "url": "https://github.com/mathieuancelin",
-      "commits_count": 8930,
+      "commits_count": 8933,
       "projects": [
         "otoroshi",
         "nio",
@@ -1371,7 +1371,7 @@
       ]
     },
     "undefined": {
-      "commits_count": 15615,
+      "commits_count": 15617,
       "projects": [
         "otoroshi",
         "otoroshi",
