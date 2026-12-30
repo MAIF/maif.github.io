@@ -5,7 +5,7 @@
       "url": "https://github.com/MAIF/otoroshi",
       "description": "Lightweight api management on top of a modern http reverse proxy",
       "homepage": "https://www.otoroshi.io",
-      "pushed_at": "2026-12-28T11:16:58Z",
+      "pushed_at": "2026-12-29T16:00:50Z",
       "contributors": [
         "mathieuancelin",
         "Zwiterrion",
@@ -36,13 +36,13 @@
         "lucbu",
         null
       ],
-      "commits_count": 12588,
+      "commits_count": 12593,
       "commits_per_contributor": [
         {
           "name": "mathieuancelin",
           "avatar_url": "https://avatars.githubusercontent.com/u/277206?v=4",
           "url": "https://github.com/mathieuancelin",
-          "commits_count": 8658
+          "commits_count": 8662
         },
         {
           "name": "Zwiterrion",
@@ -51,7 +51,7 @@
           "commits_count": 1849
         },
         {
-          "commits_count": 792
+          "commits_count": 793
         },
         {
           "commits_count": 543
@@ -555,7 +555,7 @@
       "url": "https://github.com/MAIF/maif.github.io",
       "description": "MAIF OSS webiste",
       "homepage": "https://maif.github.io",
-      "pushed_at": "2026-12-28T00:31:31Z",
+      "pushed_at": "2026-12-29T00:33:12Z",
       "contributors": [
         null,
         "baudelotphilippe",
@@ -575,10 +575,10 @@
         "cwoodrow",
         null
       ],
-      "commits_count": 12993,
+      "commits_count": 12994,
       "commits_per_contributor": [
         {
-          "commits_count": 12675
+          "commits_count": 12676
         },
         {
           "name": "baudelotphilippe",
@@ -1346,7 +1346,7 @@
       "name": "mathieuancelin",
       "avatar_url": "https://avatars.githubusercontent.com/u/277206?v=4",
       "url": "https://github.com/mathieuancelin",
-      "commits_count": 8933,
+      "commits_count": 8937,
       "projects": [
         "otoroshi",
         "nio",
@@ -1371,7 +1371,7 @@
       ]
     },
     "undefined": {
-      "commits_count": 15617,
+      "commits_count": 15619,
       "projects": [
         "otoroshi",
         "otoroshi",
