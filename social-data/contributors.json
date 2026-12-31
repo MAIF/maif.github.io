@@ -5,7 +5,7 @@
       "url": "https://github.com/MAIF/otoroshi",
       "description": "Lightweight api management on top of a modern http reverse proxy",
       "homepage": "https://www.otoroshi.io",
-      "pushed_at": "2026-12-29T16:00:50Z",
+      "pushed_at": "2026-12-30T15:58:07Z",
       "contributors": [
         "mathieuancelin",
         "Zwiterrion",
@@ -36,13 +36,13 @@
         "lucbu",
         null
       ],
-      "commits_count": 12593,
+      "commits_count": 12595,
       "commits_per_contributor": [
         {
           "name": "mathieuancelin",
           "avatar_url": "https://avatars.githubusercontent.com/u/277206?v=4",
           "url": "https://github.com/mathieuancelin",
-          "commits_count": 8662
+          "commits_count": 8664
         },
         {
           "name": "Zwiterrion",
@@ -555,7 +555,7 @@
       "url": "https://github.com/MAIF/maif.github.io",
       "description": "MAIF OSS webiste",
       "homepage": "https://maif.github.io",
-      "pushed_at": "2026-12-29T00:33:12Z",
+      "pushed_at": "2026-12-30T00:28:35Z",
       "contributors": [
         null,
         "baudelotphilippe",
@@ -575,10 +575,10 @@
         "cwoodrow",
         null
       ],
-      "commits_count": 12994,
+      "commits_count": 12995,
       "commits_per_contributor": [
         {
-          "commits_count": 12676
+          "commits_count": 12677
         },
         {
           "name": "baudelotphilippe",
@@ -1346,7 +1346,7 @@
       "name": "mathieuancelin",
       "avatar_url": "https://avatars.githubusercontent.com/u/277206?v=4",
       "url": "https://github.com/mathieuancelin",
-      "commits_count": 8937,
+      "commits_count": 8939,
       "projects": [
         "otoroshi",
         "nio",
@@ -1371,7 +1371,7 @@
       ]
     },
     "undefined": {
-      "commits_count": 15619,
+      "commits_count": 15620,
       "projects": [
         "otoroshi",
         "otoroshi",
